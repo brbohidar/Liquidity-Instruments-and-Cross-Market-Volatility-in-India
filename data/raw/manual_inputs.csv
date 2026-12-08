@@ -1,0 +1,4 @@
+Date,Variable,Value,Source
+2015-02-01,Reserves_cr,2088260,Pre-sample value entered by hand for the final run (needed for the Reserves(t-1) scaling of March 2015). Source to be documented by the author.
+2015-02-01,USDINR_avg,62.0376,Pre-sample value entered by hand for the final run (needed for dINR in March 2015). Source to be documented by the author.
+2015-03-01,OMO_net_m,-710,Pre-sample value entered by hand for the final run (needed for the OMO lag in April 2015). Source to be documented by the author.

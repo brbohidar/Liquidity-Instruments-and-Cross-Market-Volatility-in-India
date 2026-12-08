@@ -1,0 +1,4 @@
+state,tests,N_min,interactions_sig_5pct,min_p_interaction,stress_effects_sig_5pct,min_p_stress
+Deficit,4,74,0,0.07381019133526968,0,0.46072222858551254
+DeficitFull,4,132,1,0.0364787717418529,0,0.0695841636332558
+DeficitTot,4,132,0,0.2048047232426179,0,0.2541904777189736

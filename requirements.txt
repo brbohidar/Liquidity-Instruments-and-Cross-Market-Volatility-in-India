@@ -1,0 +1,15 @@
+# Versions used to produce the results in outputs/ (Python 3.13).
+# Older recent versions generally work too; the build check and run_all.py will flag problems.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+arch==9.0.0
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl==3.1.5
+# to run the notebooks
+jupyter
+nbformat
+nbclient
+ipykernel

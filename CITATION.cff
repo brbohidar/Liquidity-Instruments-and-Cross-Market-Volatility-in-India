@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Liquidity Instruments and Cross-Market Volatility in India: Do OMO and RBI Forward Operations Complement the LAF in Calming Markets? (Replication package)"
+authors:
+  - family-names: Bohidar
+    given-names: Bhagya Ranjan
+    affiliation: "XIM University, Bhubaneswar"
+version: "1.0.0"
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/brbohidar/Liquidity-Instruments-and-Cross-Market-Volatility-in-India"
+keywords:
+  - liquidity management
+  - open market operations
+  - foreign exchange intervention
+  - volatility
+  - state dependence
+  - local projections
+  - India
+  - Reserve Bank of India
+abstract: >-
+  Replication package (data, Python code and outputs) for an M.Sc. Economics dissertation
+  on whether RBI's Open Market Operations and US-dollar forward operations reduce India VIX
+  and government-bond volatility beyond the Liquidity Adjustment Facility, and whether the
+  effect depends on the state of the market. Monthly data, April 2015 to March 2026.

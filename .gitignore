@@ -1,0 +1,28 @@
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+secrets*
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Office lock files and OS files
+~$*
+.~lock.*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# data are not redistributed (see data/README.md): keep only the documentation and manual_inputs.csv
+data/raw/*
+!data/raw/manual_inputs.csv
+data/processed/*
+!data/processed/README.md
